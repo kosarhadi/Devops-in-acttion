@@ -1,4 +1,3 @@
-# Devops-in-acttion
 # 🛡️ Flask DoS/DDoS Protection
 
 A lightweight visitor-tracking and rate-limiting middleware for Flask, backed by Redis. It counts requests per IP, ranks the most active visitors, and automatically blocks any IP that crosses a request threshold.
